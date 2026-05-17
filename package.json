@@ -1,0 +1,17 @@
+{
+  "name": "make-a-hello-world-express-app-803f",
+  "version": "1.0.0",
+  "description": "Built with Burrow — make a hello-world express app that says hi from burrow with sign in",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}
